@@ -1,1 +1,3 @@
-Welcome to the WhereIsMyPhoto wiki!
+Добро пожаловать!
+
+Здесь Вы можете найти что-то полезное о WhereIsMyPhoto!
