@@ -8,6 +8,8 @@ WhereIsMyPhoto сканирует выбранную папку со всеми 
 
 [Особенности работы программы](https://github.com/va-utils/WhereIsMyPhoto/wiki/%D0%9E%D1%81%D0%BE%D0%B1%D0%B5%D0%BD%D0%BD%D0%BE%D1%81%D1%82%D0%B8-%D1%80%D0%B0%D0%B1%D0%BE%D1%82%D1%8B-%D0%BF%D1%80%D0%BE%D0%B3%D1%80%D0%B0%D0%BC%D0%BC%D1%8B)
 
+[Скачать последнюю версию](https://github.com/va-utils/WhereIsMyPhoto/releases)
+
 Для правильной работы, необходимо [дополнительное ПО](https://github.com/va-utils/WhereIsMyPhoto/wiki/%D0%94%D0%BE%D0%BF%D0%BE%D0%BB%D0%BD%D0%B8%D1%82%D0%B5%D0%BB%D1%8C%D0%BD%D0%BE%D0%B5-%D0%BF%D1%80%D0%BE%D0%B3%D1%80%D0%B0%D0%BC%D0%BC%D0%BD%D0%BE%D0%B5-%D0%BE%D0%B1%D0%B5%D1%81%D0%BF%D0%B5%D1%87%D0%B5%D0%BD%D0%B8%D0%B5)
 
 ## Авторство и условия распространения
